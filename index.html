@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bautizo Thiago Yaaron</title>
+
+
+<!-- Fuente elegante -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* Botón de música abajo a la derecha */
+.boton-musica {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 70px;
+    height: 70px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.boton-musica img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.imagenMarco {
+    width: 170px;
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #FFD700;
+    border-radius: 15px;
+    padding: 5px;
+    box-shadow: 0 0 15px #FFD700;
+}
+
+#imagenIglesia {
+    width: 220px;
+    max-width: 70%;
+    height: auto;
+    display: block;
+    margin: 20px auto 40px auto;
+    border-radius: 15px;
+    box-shadow:
+        0 0 15px #FFD700,
+        0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+
+#rosa {
+    width: 350px;
+    height: auto;
+    max-width: 95%;
+    display: block;
+    margin: 30px auto 15px auto;
+    border-radius: 20px;
+    object-fit: contain;
+    box-shadow:
+        0 0 20px #FFD700,
+        0 0 40px rgba(255, 215, 0, 0.5);
+}
+
+#imagenContador {
+    width: 150px;
+    max-width: 40%;
+    height: auto;
+    display: block;
+    margin: 25px auto 40px auto;
+    border-radius: 15px;
+    box-shadow:
+        0 0 15px #FFD700,
+        0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+.frasePrincipal {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #FFD700;
+    text-align: center;
+    margin: 10px auto 35px auto;
+    padding: 0 20px;
+    text-shadow: 0 0 8px #8b6508;
+}
+
+body{
+
+    margin:0;
+    padding:0;
+
+    background:linear-gradient(#061a40,#003566,#001d3d);
+
+    min-height:100vh;
+
+    text-align:center;
+
+    color:#FFD700;
+
+    font-family:'Great Vibes', cursive;
+
+    overflow-x:hidden;
+
+}
+
+
+
+h1{
+
+    font-size:60px;
+
+    text-shadow:0 0 10px #b8860b;
+
+}
+
+
+
+h2{
+
+    font-size:40px;
+
+}
+
+
+
+h3{
+
+    font-size:30px;
+
+}
+
+
+
+p{
+
+    font-size:28px;
+
+}
+
+
+
+
+/* FRASES */
+
+.frase{
+
+    font-size:35px;
+
+    margin:40px;
+
+}
+
+.tituloBautizo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    color: #FFD700;
+    text-align: center;
+    margin: 30px 0 10px 0;
+    text-shadow: 0 0 10px #8b6508;
+}
+
+
+/* BOTONES */
+
+.boton{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:30px;
+
+    background:#d4af37;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 35px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    margin:20px;
+
+    box-shadow:0 0 15px #FFD700;
+
+}
+
+
+
+.boton:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+/* PLANETAS DIFERENTES */
+
+.planeta {
+    position: absolute;
+    border-radius: 50%;
+    animation: flotar 8s ease-in-out infinite;
+}
+
+/* Planeta azul */
+.planeta1 {
+    width: 70px;
+    height: 70px;
+    top: 150px;
+    left: 3%;
+    background: radial-gradient(circle, #8be9fd, #0066ff, #001f54);
+    box-shadow: 0 0 20px #00bfff;
+}
+
+/* Planeta rosa */
+.planeta2 {
+    width: 40px;
+    height: 40px;
+    top: 350px;
+    right: 5%;
+    background: radial-gradient(circle, #ffb6c1, #ff1493, #8b004f);
+    box-shadow: 0 0 15px #ff69b4;
+}
+
+/* Planeta morado */
+.planeta3 {
+    width: 90px;
+    height: 90px;
+    bottom: 180px;
+    left: 5%;
+    background: radial-gradient(circle, #e0aaff, #7b2cbf, #240046);
+    box-shadow: 0 0 25px #c77dff;
+}
+
+/* Planeta verde */
+.planeta4 {
+    width: 50px;
+    height: 50px;
+    top: 80px;
+    right: 20%;
+    background: radial-gradient(circle, #b7efc5, #2dc653, #006400);
+    box-shadow: 0 0 18px #00ff66;
+}
+
+/* Movimiento suave */
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* LUNA */
+.luna {
+    width: 70px;
+    height: 70px;
+    background: #fff8dc;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    right: 30px;
+    box-shadow:
+        0 0 20px white,
+        0 0 40px #FFD700;
+}
+
+
+/* ========================= */
+/* AJUSTES PARA CELULAR */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+    .planeta1 {
+        width: 45px;
+        height: 45px;
+        top: 120px;
+        left: 2%;
+    }
+
+    .planeta2 {
+        width: 28px;
+        height: 28px;
+        top: 300px;
+        right: 3%;
+    }
+
+    .planeta3 {
+        width: 60px;
+        height: 60px;
+        bottom: 120px;
+        left: 2%;
+    }
+
+    .planeta4 {
+        width: 35px;
+        height: 35px;
+        top: 70px;
+        right: 15%;
+    }
+
+    .luna {
+        width: 50px;
+        height: 50px;
+        top: 30px;
+        right: 20px;
+        box-shadow:
+            0 0 15px white,
+            0 0 25px #FFD700;
+    }
+}
+
+/* ESTRELLAS EN MOVIMIENTO */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+
+background-image:
+radial-gradient(circle,#fff 2px,transparent 3px),
+radial-gradient(circle,#FFD700 1px,transparent 2px),
+radial-gradient(circle,#fff 1px,transparent 2px);
+
+
+background-size:
+120px 120px,
+80px 80px,
+150px 150px;
+
+
+animation:estrellas 20s linear infinite;
+
+
+z-index:-1;
+
+}
+/* COMETA */
+
+.cometa{
+
+position:absolute;
+
+width:25px;
+
+height:25px;
+
+background:white;
+
+border-radius:50%;
+
+top:20%;
+
+left:-100px;
+
+
+box-shadow:
+
+0 0 20px white,
+0 0 40px #ffd700;
+
+
+animation:cometaMovimiento 12s linear infinite;
+
+}
+
+
+
+/* Cola del cometa */
+
+.cometa::before{
+
+content:"";
+
+position:absolute;
+
+width:180px;
+
+height:8px;
+
+background:linear-gradient(
+90deg,
+transparent,
+#ffd700,
+white
+);
+
+
+right:20px;
+
+top:10px;
+
+border-radius:50%;
+
+}
+
+
+
+@keyframes cometaMovimiento{
+
+
+0%{
+
+transform:translate(0,0) rotate(-25deg);
+
+}
+
+
+50%{
+
+transform:translate(700px,200px) rotate(-25deg);
+
+}
+
+
+100%{
+
+transform:translate(1400px,-100px) rotate(-25deg);
+
+}
+
+
+}
+
+
+
+@keyframes estrellas{
+
+
+0%{
+
+background-position:
+0 0,
+0 0,
+0 0;
+
+}
+
+
+
+100%{
+
+background-position:
+500px 1000px,
+300px 700px,
+800px 400px;
+
+}
+
+
+}
+
+/* Imágenes */
+
+.icono{
+
+    width:180px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.principitoFinal{
+
+    width:250px;
+
+    margin-top:40px;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- Elementos del cielo -->
+
+<div class="luna"></div>
+
+
+<div class="planeta planeta1"></div>
+
+<div class="planeta planeta2"></div>
+
+<div class="planeta planeta3"></div>
+
+<div class="planeta planeta4"></div>
+
+<div class="cometa">
+
+</div>
+
+
+<!-- BOTÓN DE MÚSICA -->
+<button id="botonMusica" class="boton-musica">
+    <img src="img/icono.jpg" alt="Música">
+</button>
+
+<audio id="musica" loop>
+    <source src="cancion.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- IMAGEN Y FRASE -->
+
+<h1 class="tituloBautizo">
+    Mi Bautizo
+</h1>
+
+<img src="img/portado.png" id="rosa" alt="Mi bautizo">
+
+<p class="frasePrincipal">
+    "Lo esencial es invisible a los ojos."
+</p>
+
+<!-- CONTADOR -->
+
+<h2>
+    Faltan para este gran día
+</h2>
+
+<div id="contador"
+     style="font-size:40px;font-weight:bold;color:#FFD700;margin-top:30px;">
+</div>
+
+
+<!-- IMAGEN DEBAJO DEL CONTADOR -->
+
+<img src="img/dos.jpg"
+     id="imagenContador"
+     alt="Bautizo Thiago">
+
+
+
+<!-- CEREMONIA RELIGIOSA -->
+
+ <h1>
+    Ceremonia Religiosa
+</h1>
+
+<img src="img/iglesia.png"
+     class="imagenMarco"
+     alt="Iglesia">
+
+<h2>
+    15 de Agosto de 2026
+</h2>
+
+<h3>
+    Hora: 18:00 PM
+</h3>
+
+<p>
+    Parroquia Santa Catalina de Suecia
+</p>
+
+<a href="https://maps.app.goo.gl/n6HcBF2WRqU2vbsNA"
+   target="_blank">
+
+    <button class="boton">
+        📍 Ver ubicación
+    </button>
+
+</a>
+
+
+<!-- RECEPCIÓN -->
+
+<h1>
+    Recepción
+</h1>
+
+<img src="img/tres.png"
+     class="imagenMarco"
+     alt="Recepción">
+
+<h2>
+    Después de la ceremonia
+</h2>
+
+<h3>
+    Calle Grabados 158
+</h3>
+
+<p>
+    ¡Te esperamos para celebrar este momento tan especial!
+</p>
+
+<a href="https://maps.app.goo.gl/Evj7aTtavfinrSye9"
+   target="_blank">
+
+    <button class="boton">
+         Ver ubicación
+    </button>
+
+</a>
+
+
+<!-- MIS PADRES -->
+
+<!-- MIS PADRES -->
+
+<h1>
+    Mis Papas
+</h1>
+
+<img src="img/cuatro.png"
+     alt="Mis Padres"
+     style="
+        width:130px;
+        max-width:70%;
+        height:auto;
+        display:block;
+        margin:20px auto;
+        border:5px solid #FFD700;
+        border-radius:15px;
+        padding:5px;
+        box-shadow:0 0 15px #FFD700;
+     ">
+
+<h2>
+    Con cariño me acompañan
+</h2>
+
+<div class="padres">
+
+    <p>
+        Kevin Aaron Herrera Tula
+    </p>
+
+    <p>
+        Tabatha Yuriko Torres Sánchez
+    </p>
+
+</div>
+
+
+<!-- MIS PADRINOS -->
+
+<h1>
+    Mis Padrinos
+</h1>
+
+<img src="img/cinco.png"
+     alt="Mis Padrinos"
+     style="
+        width:130px;
+        max-width:70%;
+        height:auto;
+        display:block;
+        margin:20px auto;
+        border:5px solid #FFD700;
+        border-radius:15px;
+        padding:5px;
+        box-shadow:0 0 15px #FFD700;
+     ">
+
+<div class="padrinos">
+
+    <p>
+        Carlos Esteban Herrera Bonilla
+        </p>
+<p>
+        Pamela Tula Vazquez 
+    </p>
+
+</div>
+
+
+<!-- CONFIRMACIÓN -->
+
+<h1>
+    Confirma tu asistencia
+</h1>
+
+<p>
+    Tu presencia hará este día aún más especial.
+</p>
+
+<img src="img/rosa.jpg"
+     alt="Rosa"
+     style="
+        width:120px;
+        height:auto;
+        display:block;
+        margin:20px auto;
+        border-radius:12px;
+        border:3px solid #FFD700;
+        padding:3px;
+        box-shadow:0 0 12px #FFD700;
+     ">
+
+<a href="https://wa.me/525540423020?text=Hola%2C%20confirmo%20mi%20asistencia%20al%20Bautizo%20de%20Thiago%20Yaaron"
+   target="_blank">
+
+    <button class="boton">
+        💚 Confirmar por WhatsApp
+    </button>
+
+</a>
+
+
+<!-- FINAL -->
+
+<img src="img/principito_planeta.png"
+     class="principitoFinal">
+
+<h1>
+    ¡Te Esperamos!
+</h1>
+
+<p class="frase">
+    Será un honor compartir contigo este momento tan especial en la vida de
+
+    <br><br>
+
+    <strong>
+        Thiago Yaaron
+    </strong>
+</p>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const botonMusica = document.getElementById("botonMusica");
+const musica = document.getElementById("musica");
+
+botonMusica.addEventListener("click", function () {
+
+    if (musica.paused) {
+
+        musica.play();
+
+        botonMusica.innerHTML = "⏸ Pausar música";
+
+    } else {
+
+        musica.pause();
+
+        botonMusica.innerHTML = "🎵 Música";
+
+    }
+
+});
+
+
+/* CONTADOR */
+
+const fechaEvento = new Date("August 15, 2026 12:00:00").getTime();
+
+const contador = setInterval(function () {
+
+    const ahora = new Date().getTime();
+
+    const distancia = fechaEvento - ahora;
+
+    const dias = Math.floor(
+        distancia / (1000 * 60 * 60 * 24)
+    );
+
+    const horas = Math.floor(
+        (distancia % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+    const minutos = Math.floor(
+        (distancia % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+    const segundos = Math.floor(
+        (distancia % (1000 * 60))
+        / 1000
+    );
+
+
+    if (distancia > 0) {
+
+        document.getElementById("contador").innerHTML =
+            dias + " días " +
+            horas + " horas " +
+            minutos + " minutos " +
+            segundos + " segundos";
+
+    } else {
+
+        clearInterval(contador);
+
+        document.getElementById("contador").innerHTML =
+            "¡Hoy es el gran día!";
+
+    }
+
+}, 1000);
+
+</script>
+
+
+</body>
+
+</html>
